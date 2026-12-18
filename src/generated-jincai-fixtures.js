@@ -18484,7 +18484,7 @@ window.__JINCAI_DATA__ = {
       }
     }
   ],
-  "enrichedAt": "2026-12-18T20:21:26.009Z",
+  "enrichedAt": "2026-12-18T23:46:53.581Z",
   "enrichment": {
     "providerOverrides": 0,
     "apiFootball": "synced",
