@@ -5,7 +5,7 @@ window.__FIXTURES_DATA__ = {
   "dateTo": "2026-07-31",
   "count": 0,
   "matches": [],
-  "enrichedAt": "2026-12-21T00:01:22.313Z",
+  "enrichedAt": "2026-12-21T05:58:39.166Z",
   "enrichment": {
     "providerOverrides": 0,
     "apiFootball": "synced",
