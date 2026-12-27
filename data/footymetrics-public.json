@@ -1,89 +1,89 @@
 {
   "source": "footymetrics-public",
-  "generatedAt": "2026-12-27T02:06:50.539Z",
+  "generatedAt": "2026-12-27T09:05:52.649Z",
   "pages": [
     {
       "path": "/predictions",
       "url": "https://www.footymetrics.com/predictions",
-      "fetchedAt": "2026-12-27T02:06:48.424Z",
-      "bytes": 230437,
+      "fetchedAt": "2026-12-27T09:05:49.799Z",
+      "bytes": 230400,
       "rowCount": 1,
       "serverTotal": null
     },
     {
       "path": "/predictions/1x2",
       "url": "https://www.footymetrics.com/predictions/1x2",
-      "fetchedAt": "2026-12-27T02:06:48.675Z",
-      "bytes": 623290,
+      "fetchedAt": "2026-12-27T09:05:50.039Z",
+      "bytes": 618646,
       "rowCount": 0,
       "serverTotal": null
     },
     {
       "path": "/predictions/btts",
       "url": "https://www.footymetrics.com/predictions/btts",
-      "fetchedAt": "2026-12-27T02:06:48.936Z",
-      "bytes": 804084,
+      "fetchedAt": "2026-12-27T09:05:50.302Z",
+      "bytes": 799492,
       "rowCount": 0,
       "serverTotal": null
     },
     {
       "path": "/predictions/goals-over-under",
       "url": "https://www.footymetrics.com/predictions/goals-over-under",
-      "fetchedAt": "2026-12-27T02:06:49.164Z",
-      "bytes": 663829,
+      "fetchedAt": "2026-12-27T09:05:50.548Z",
+      "bytes": 657901,
       "rowCount": 0,
       "serverTotal": null
     },
     {
       "path": "/predictions/team-goals",
       "url": "https://www.footymetrics.com/predictions/team-goals",
-      "fetchedAt": "2026-12-27T02:06:49.410Z",
-      "bytes": 706926,
+      "fetchedAt": "2026-12-27T09:05:50.781Z",
+      "bytes": 702351,
       "rowCount": 0,
       "serverTotal": null
     },
     {
       "path": "/predictions/double-chance",
       "url": "https://www.footymetrics.com/predictions/double-chance",
-      "fetchedAt": "2026-12-27T02:06:49.646Z",
-      "bytes": 579627,
+      "fetchedAt": "2026-12-27T09:05:51.005Z",
+      "bytes": 575017,
       "rowCount": 0,
       "serverTotal": null
     },
     {
       "path": "/predictions/1x2-ht",
       "url": "https://www.footymetrics.com/predictions/1x2-ht",
-      "fetchedAt": "2026-12-27T02:06:49.884Z",
-      "bytes": 635923,
+      "fetchedAt": "2026-12-27T09:05:51.230Z",
+      "bytes": 632277,
       "rowCount": 0,
       "serverTotal": null
     },
     {
       "path": "/predictions/tomorrow",
       "url": "https://www.footymetrics.com/predictions/tomorrow",
-      "fetchedAt": "2026-12-27T02:06:50.096Z",
-      "bytes": 230799,
+      "fetchedAt": "2026-12-27T09:05:51.993Z",
+      "bytes": 230629,
       "rowCount": 1,
       "serverTotal": null
     },
     {
       "path": "/predictions/yesterday",
       "url": "https://www.footymetrics.com/predictions/yesterday",
-      "fetchedAt": "2026-12-27T02:06:50.312Z",
-      "bytes": 261899,
-      "rowCount": 0,
+      "fetchedAt": "2026-12-27T09:05:52.388Z",
+      "bytes": 231824,
+      "rowCount": 1,
       "serverTotal": null
     },
     {
       "path": "/fixtures/26672123-major-league-soccer-san-diego-dallas",
       "url": "https://www.footymetrics.com/fixtures/26672123-major-league-soccer-san-diego-dallas",
-      "fetchedAt": "2026-12-27T02:06:50.539Z",
+      "fetchedAt": "2026-12-27T09:05:52.649Z",
       "bytes": 360538,
       "rowCount": 0,
       "serverTotal": 0
     }
   ],
-  "count": 2,
+  "count": 3,
   "errors": [],
   "rows": [
     {
@@ -107,6 +107,25 @@
     },
     {
       "sourcePath": "/predictions/tomorrow",
+      "rowId": "",
+      "fixtureApid": null,
+      "slug": "",
+      "timestamp": "",
+      "league": null,
+      "home": "",
+      "away": "",
+      "locked": false,
+      "finished": false,
+      "score": null,
+      "bestTip": null,
+      "settlement": null,
+      "actual": null,
+      "matchResult": null,
+      "form": null,
+      "modelStats": null
+    },
+    {
+      "sourcePath": "/predictions/yesterday",
       "rowId": "",
       "fixtureApid": null,
       "slug": "",
